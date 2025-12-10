@@ -1,0 +1,47 @@
+.DS_Store
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+lib/
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*.local
+
+# Coverage
+coverage/
+.nyc_output/
+lcov-report/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Caches
+.cache/
+.parcel-cache/
+
+# Misc
+*.tgz
+*.log
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
